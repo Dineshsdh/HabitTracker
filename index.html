@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1b263b" />
+  <title>21-Day Habit Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <meta name="description" content="Progress daily with a 21-day habit tracker. Mark each day as completed and watch your streak grow." />
+</head>
+<body>
+  <main class="app-shell">
+    <div id="confetti-container" class="confetti-container" aria-hidden="true"></div>
+    <header class="hero">
+      <h1>21-Day Habit Tracker</h1>
+      <p>Starts tomorrow. Tap a day and mark it completed to strike-through.</p>
+    </header>
+
+    <section class="tracker-card">
+      <div class="progress-group">
+        <span id="streak">Streak: 0 / 21</span>
+        <span id="date-range"></span>
+      </div>
+      <ul id="day-list" class="day-list" aria-live="polite"></ul>
+      <p id="unlock-hint" class="unlock-hint">Complete Day 1 to unlock Day 2.</p>
+      <div class="actions">
+        <button id="reset-btn" class="btn btn-clear">Reset Progress</button>
+      </div>
+    </section>
+
+    <div class="pwa-hint">
+      <strong>Tip:</strong> Add to home screen for offline use and native experience.
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
